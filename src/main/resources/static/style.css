@@ -1,0 +1,93 @@
+:root {
+    --gold: #d4af37;
+    --dark-bg: #121212;
+    --darker-bg: #0a0a0a;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--dark-bg);
+    color: #e0e0e0;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .font-playfair {
+    font-family: 'Playfair Display', serif;
+}
+
+.text-gold { color: var(--gold) !important; }
+.bg-gold { background-color: var(--gold) !important; }
+.bg-darker { background-color: var(--darker-bg) !important; }
+.border-gold { border: 1px solid var(--gold) !important; }
+.tracking-wide { letter-spacing: 2px; }
+.fs-7 { font-size: 0.85rem; }
+
+/* Buttons */
+.btn-gold {
+    background-color: var(--gold);
+    color: #000;
+    border: 1px solid var(--gold);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: transparent;
+    color: var(--gold);
+}
+.btn-outline-gold {
+    background-color: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    transition: all 0.3s ease;
+}
+.btn-outline-gold:hover {
+    background-color: var(--gold);
+    color: #000;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 75vh;
+    background: url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=2000&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(18,18,18,0.6) 0%, rgba(18,18,18,1) 100%);
+}
+
+/* Book Cards */
+.book-card {
+    background-color: transparent;
+    border: none;
+    transition: transform 0.4s ease;
+}
+.book-card:hover {
+    transform: translateY(-8px);
+}
+.book-cover {
+    height: 350px;
+    object-fit: cover;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border-radius: 4px;
+    transition: box-shadow 0.4s ease;
+}
+.book-card:hover .book-cover {
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+}
+
+/* Custom Inputs */
+.form-custom {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #555;
+    border-radius: 0;
+    color: #fff;
+    padding-left: 0;
+}
+.form-custom:focus {
+    background-color: transparent;
+    color: #fff;
+    box-shadow: none;
+    border-bottom: 1px solid var(--gold);
+}
